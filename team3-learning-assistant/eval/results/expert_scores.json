@@ -1,0 +1,16 @@
+{
+  "baseline": {
+    "rated": 30,
+    "correct": 30,
+    "auto_flagged_but_correct": 5,
+    "auto_ok_but_wrong": 0,
+    "expert_accuracy": 1.0
+  },
+  "pipeline": {
+    "rated": 35,
+    "correct": 30,
+    "auto_flagged_but_correct": 2,
+    "auto_ok_but_wrong": 0,
+    "expert_accuracy": 0.857
+  }
+}

@@ -1,0 +1,392 @@
+{
+  "baseline": {
+    "title": "Baseline: Закон на Ом и електрически вериги",
+    "topic": "Закон на Ом и електрически вериги",
+    "questions": [
+      {
+        "question": "Какъв е математическият израз на закона на Ом за единичен участък от електрическа верига?",
+        "options": [
+          "I = U * R",
+          "I = U / R",
+          "I = R / U",
+          "I = U + R"
+        ],
+        "correct_index": 1,
+        "id": 1,
+        "type": "mcq",
+        "subtopic": "",
+        "difficulty": "medium",
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": false,
+            "ok": null,
+            "expected": null,
+            "got": null,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": true,
+            "solver_index": 1,
+            "confidence": 1.0,
+            "reasoning": "The question asks for the mathematical expression of Ohm's Law for a single section of an electric circuit. Ohm's Law states that the current (I) flowing through a conductor between two points is directly proportional to the voltage (U) across the two points and inversely proportional to the resistance (R) of the conductor. The standard formula is I = U / R. Let's evaluate the options: A) I = U * R (Incorrect, this would mean current increases with resistance, which is false). B) I = R / U (Inco",
+            "msg": ""
+          },
+          "judge": null
+        }
+      },
+      {
+        "question": "Каква е формулата за общото съпротивление (Req) при последователно свързани резистори R1 и R2?",
+        "options": [
+          "Req = (R1 * R2) / (R1 + R2)",
+          "Req = R1 + R2",
+          "Req = 1/R1 + 1/R2",
+          "Req = R1 - R2"
+        ],
+        "correct_index": 1,
+        "id": 2,
+        "type": "mcq",
+        "subtopic": "",
+        "difficulty": "medium",
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": false,
+            "ok": null,
+            "expected": null,
+            "got": null,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": true,
+            "solver_index": 1,
+            "confidence": 1.0,
+            "reasoning": "When resistors are connected in series, the same current flows through each resistor. The total voltage across the combination is the sum of the voltages across each individual resistor (V_total = V1 + V2). Using Ohm's Law (V = IR), we have I * Req = I * R1 + I * R2. Dividing both sides by the current I gives Req = R1 + R2.",
+            "msg": ""
+          },
+          "judge": null
+        }
+      },
+      {
+        "question": "Каква е формулата за общото съпротивление (Req) при паралелно свързани резистори R1 и R2?",
+        "options": [
+          "Req = R1 + R2",
+          "Req = (R1 * R2) / (R1 + R2)",
+          "Req = R1 * R2",
+          "Req = R1 / R2"
+        ],
+        "correct_index": 1,
+        "id": 3,
+        "type": "mcq",
+        "subtopic": "",
+        "difficulty": "medium",
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": false,
+            "ok": null,
+            "expected": null,
+            "got": null,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": true,
+            "solver_index": 1,
+            "confidence": 1.0,
+            "reasoning": "For resistors connected in parallel, the reciprocal of the equivalent resistance is the sum of the reciprocals of the individual resistances: 1/Req = 1/R1 + 1/R2. Combining the fractions on the right side gives 1/Req = (R2 + R1) / (R1 * R2). Inverting both sides yields Req = (R1 * R2) / (R1 + R2).",
+            "msg": ""
+          },
+          "judge": null
+        }
+      },
+      {
+        "question": "Какво представлява електричната мощност (P) в активен участък от верига?",
+        "options": [
+          "P = U * I",
+          "P = U / I",
+          "P = I / U",
+          "P = U + I"
+        ],
+        "correct_index": 0,
+        "id": 4,
+        "type": "mcq",
+        "subtopic": "",
+        "difficulty": "medium",
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": false,
+            "ok": null,
+            "expected": null,
+            "got": null,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": true,
+            "solver_index": 0,
+            "confidence": 1.0,
+            "reasoning": "Electric power (P) in an electrical circuit is defined as the rate at which electrical energy is transferred by an electric circuit. In a DC circuit or for instantaneous power in an AC circuit, it is the product of the voltage (U or V) across the component and the current (I) flowing through it. Therefore, the formula is P = U * I. Option A adds them (dimensionally incorrect), Option B divides current by voltage (which is conductance, 1/R), and Option C divides voltage by current (which is resis",
+            "msg": ""
+          },
+          "judge": null
+        }
+      },
+      {
+        "question": "Ако напрежението в една верига се удвои, а съпротивлението остане постоянно, какво се случва с тока?",
+        "options": [
+          "Токут намалява наполовина",
+          "Токут остава непроменен",
+          "Токут се удвоява",
+          "Токут се учетверява"
+        ],
+        "correct_index": 2,
+        "id": 5,
+        "type": "mcq",
+        "subtopic": "",
+        "difficulty": "medium",
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": false,
+            "ok": null,
+            "expected": null,
+            "got": null,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": true,
+            "solver_index": 2,
+            "confidence": 1.0,
+            "reasoning": "According to Ohm's Law, the current (I) in an electrical circuit is directly proportional to the voltage (V) and inversely proportional to the resistance (R), expressed as I = V/R. If the resistance R remains constant and the voltage V is doubled (2V), the new current I' becomes 2V/R, which is equal to 2 * (V/R) or 2I. Therefore, the current doubles.",
+            "msg": ""
+          },
+          "judge": null
+        }
+      }
+    ]
+  },
+  "pipeline": {
+    "title": "Тест: Закон на Ом и електрически вериги",
+    "topic": "Закон на Ом и електрически вериги",
+    "questions": [
+      {
+        "id": 1,
+        "type": "mcq",
+        "subtopic": "Формулировка на закона на Ом",
+        "difficulty": "easy",
+        "question": "Каква е математическата формула, описваща връзката между напрежението (U), тока (I) и съпротивлението (R) в електрическа верига?",
+        "options": [
+          "R = U * I",
+          "I = U * R",
+          "U = R / I",
+          "U = I * R"
+        ],
+        "correct_index": 3,
+        "explanation": "Законът на Ом гласи, че напрежението е равно на произведението от тока и съпротивлението. Следователно правилната формула е U = I * R.",
+        "calc_expr": null,
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": false,
+            "ok": null,
+            "expected": null,
+            "got": null,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": true,
+            "solver_index": 3,
+            "confidence": 1.0,
+            "reasoning": "The question asks for the mathematical formula describing the relationship between voltage (U), current (I), and resistance (R) in an electrical circuit. This relationship is defined by Ohm's Law. Ohm's Law states that the voltage across a conductor is directly proportional to the current flowing through it, provided all physical conditions and temperatures remain constant. The standard formula is U = I * R, where U is voltage, I is current, and R is resistance. Let's check the options: A) R = U",
+            "msg": ""
+          },
+          "judge": null
+        },
+        "first_pass_status": "verified"
+      },
+      {
+        "id": 2,
+        "type": "mcq",
+        "subtopic": "Изчисляване на съпротивление",
+        "difficulty": "medium",
+        "question": "Колко е съпротивлението на резистор, през който тече ток от 2 A при приложено напрежение от 10 V?",
+        "options": [
+          "12 Ω",
+          "0.2 Ω",
+          "5 Ω",
+          "20 Ω"
+        ],
+        "correct_index": 2,
+        "explanation": "Съпротивлението се изчислява по формулата R = U / I. Замествайки стойностите, получаваме R = 10 / 2 = 5 Ω.",
+        "calc_expr": "10 / 2",
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": true,
+            "ok": true,
+            "expected": 5.0,
+            "got": 5.0,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": true,
+            "solver_index": 2,
+            "confidence": 1.0,
+            "reasoning": "Using Ohm's Law, R = V/I. Given V = 10 V and I = 2 A, R = 10 / 2 = 5 Ω. This corresponds to the second option.",
+            "msg": ""
+          },
+          "judge": null
+        },
+        "first_pass_status": "verified"
+      },
+      {
+        "id": 3,
+        "type": "mcq",
+        "subtopic": "Сериен съединител",
+        "difficulty": "medium",
+        "question": "Ако два резистора със съпротивления 4 Ω и 6 Ω са свързани последователно, каква е общата еквивалентна съпротивление на веригата?",
+        "options": [
+          "2.4 Ω",
+          "1 Ω",
+          "24 Ω",
+          "10 Ω"
+        ],
+        "correct_index": 3,
+        "explanation": "При последователно свързване общото съпротивление е сума от отделните съпротивления. R_total = 4 + 6 = 10 Ω.",
+        "calc_expr": "4 + 6",
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": true,
+            "ok": true,
+            "expected": 10.0,
+            "got": 10.0,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": true,
+            "solver_index": 3,
+            "confidence": 1.0,
+            "reasoning": "When resistors are connected in series, their resistances add up algebraically. The formula for the equivalent resistance (R_eq) is R_eq = R1 + R2. Given R1 = 4 Ω and R2 = 6 Ω, the calculation is 4 + 6 = 10 Ω. This corresponds to the first option.",
+            "msg": ""
+          },
+          "judge": null
+        },
+        "first_pass_status": "verified"
+      },
+      {
+        "id": 4,
+        "type": "mcq",
+        "subtopic": "Паралелен съединител",
+        "difficulty": "hard",
+        "question": "Два резистора със съпротивления 6 Ω и 3 Ω са свързани паралелно. Какво е общото еквивалентно съпротивление на тази част от веригата?",
+        "options": [
+          "9 Ω",
+          "1.5 Ω",
+          "2 Ω",
+          "4.5 Ω"
+        ],
+        "correct_index": 2,
+        "explanation": "При паралелно свързване обратната стойност на общото съпротивление е сума от обратните стойности на отделните съпротивления: 1/R = 1/6 + 1/3 = 1/2. Следователно R = 2 Ω.",
+        "calc_expr": "1 / (1/6 + 1/3)",
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": true,
+            "ok": true,
+            "expected": 2.0,
+            "got": 2.0,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": true,
+            "solver_index": 2,
+            "confidence": 1.0,
+            "reasoning": "For two resistors connected in parallel, the equivalent resistance $R_{eq}$ is calculated using the formula: $\\frac{1}{R_{eq}} = \\frac{1}{R_1} + \\frac{1}{R_2}$. Given $R_1 = 6 \\, \\Omega$ and $R_2 = 3 \\, \\Omega$, we substitute the values: $\\frac{1}{R_{eq}} = \\frac{1}{6} + \\frac{1}{3}$. To add the fractions, find a common denominator (which is 6): $\\frac{1}{6} + \\frac{2}{6} = \\frac{3}{6} = \\frac{1}{2}$. Therefore, $\\frac{1}{R_{eq}} = \\frac{1}{2}$, which implies $R_{eq} = 2 \\, \\Omega$. This corresp",
+            "msg": ""
+          },
+          "judge": null
+        },
+        "first_pass_status": "verified"
+      },
+      {
+        "id": 5,
+        "type": "mcq",
+        "subtopic": "Електрическа мощност",
+        "difficulty": "medium",
+        "question": "Каква е електрическата мощност, консумирана от резистор със съпротивление 10 Ω, ако напрежението върху него е 20 V?",
+        "options": [
+          "20 W",
+          "400 W",
+          "10 W",
+          "40 W"
+        ],
+        "correct_index": 0,
+        "explanation": "Електрическата мощност P може да се изчисли чрез формулата P = U²/R, където U е напрежението, а R е съпротивлението. Замествайки стойностите: P = (20 V)² / 10 Ω = 400 / 10 = 40 W. (Забележка: Опция 1 е 20 W, което е грешно. Да проверим отново. P = U*I. I = U/R = 20/10 = 2 A. P = 20 * 2 = 40 W. Изглежда има грешка в опциите или в анализа ми. Да прегледам опциите: 40 W, 20 W, 10 W, 400 W. Правилният отговор е 40 W. Индексът на 40 W е 0. Да коригирам correct_index на 0.)",
+        "calc_expr": "20**2 / 10",
+        "verification": {
+          "status": "disputed",
+          "reasons": [
+            "числова проверка: изчислено 40, а ключът съдържа 20",
+            "сляпо решаване: независимо решение не съвпада с ключа"
+          ],
+          "structure": [],
+          "numeric": {
+            "applicable": true,
+            "ok": false,
+            "expected": 40.0,
+            "got": 20.0,
+            "msg": "изчислено 40, а ключът съдържа 20"
+          },
+          "blind": {
+            "applicable": true,
+            "ok": false,
+            "solver_index": 3,
+            "confidence": 1.0,
+            "reasoning": "The electric power $P$ consumed by a resistor can be calculated using the formula $P = \\frac{V^2}{R}$, where $V$ is the voltage and $R$ is the resistance. Given $V = 20 \\text{ V}$ and $R = 10 \\ \\Omega$, we substitute these values into the equation: $P = \\frac{20^2}{10} = \\frac{400}{10} = 40 \\text{ W}$. This corresponds to the second option.",
+            "msg": "независимо решение не съвпада с ключа"
+          },
+          "judge": null
+        },
+        "first_pass_status": "disputed",
+        "repair_attempts": 1
+      }
+    ],
+    "summary": {
+      "verified": 4,
+      "disputed": 1,
+      "invalid": 0,
+      "unchecked": 0
+    },
+    "seconds": 98.06,
+    "llm_calls": 8,
+    "model": "groq:qwen/qwen3.8-27b"
+  }
+}

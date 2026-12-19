@@ -1,0 +1,390 @@
+{
+  "baseline": {
+    "title": "Baseline: Зъбни предавки и предавателно отношение",
+    "topic": "Зъбни предавки и предавателно отношение",
+    "questions": [
+      {
+        "question": "Как се дефинира предавателното отношение (i) при проста зъбна предавка?",
+        "options": [
+          "Отношението на броя зъби на водещата зъбна колела към броя зъби на водената зъбна колела (Z1/Z2)",
+          "Отношението на броя зъби на водената зъбна колела към броя зъби на водещата зъбна колела (Z2/Z1)",
+          "Отношението на обиколката на водещата зъбна колела към обиколката на водената зъбна колела",
+          "Произведението на броя зъби на двете зъбни колела (Z1 * Z2)"
+        ],
+        "correct_index": 1,
+        "id": 1,
+        "type": "mcq",
+        "subtopic": "",
+        "difficulty": "medium",
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": false,
+            "ok": null,
+            "expected": null,
+            "got": null,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": true,
+            "solver_index": 1,
+            "confidence": 0.95,
+            "reasoning": "The transmission ratio (i) of a simple gear train is defined as the ratio of the number of teeth on the driven gear (Z2) to the number of teeth on the driving gear (Z1). This is because the angular velocity of the driving gear (ω1) is inversely proportional to the number of teeth, and the transmission ratio is typically defined as i = ω1/ω2 = Z2/Z1. Therefore, the correct definition is the ratio of the number of teeth on the driven gear to the number of teeth on the driving gear.",
+            "msg": ""
+          },
+          "judge": null
+        }
+      },
+      {
+        "question": "Ако водещата зъбна колела има 20 зъба, а водената има 80 зъба, каква е скоростта на въртене на водената зъбна колела спрямо водещата?",
+        "options": [
+          "4 пъти по-бързо",
+          "2 пъти по-бързо",
+          "4 пъти по-бавно",
+          "2 пъти по-бавно"
+        ],
+        "correct_index": 2,
+        "id": 2,
+        "type": "mcq",
+        "subtopic": "",
+        "difficulty": "medium",
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": false,
+            "ok": null,
+            "expected": null,
+            "got": null,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": true,
+            "solver_index": 2,
+            "confidence": 1.0,
+            "reasoning": "The gear ratio is determined by the number of teeth. The driving gear has 20 teeth and the driven gear has 80 teeth. The ratio of the driven gear's teeth to the driving gear's teeth is 80 / 20 = 4. Since the driven gear has more teeth, it rotates slower. Specifically, for every one rotation of the driving gear, the driven gear rotates 1/4 of a turn. Therefore, the driven gear rotates 4 times slower than the driving gear.",
+            "msg": ""
+          },
+          "judge": null
+        }
+      },
+      {
+        "question": "Какво представлява модулът (m) на зъбната колела?",
+        "options": [
+          "Разликата между диаметъра на върха и диаметъра на корена на зъба",
+          "Числото, получено чрез деленето на деленията (p) на число Пи (π), или отношението на деленията към броя зъби",
+          "Ъгълът на наклон на зъбите спрямо оста на въртене",
+          "Разстоянието между две съседни зъба, измерено по дъгата на делителната окръжност"
+        ],
+        "correct_index": 1,
+        "id": 3,
+        "type": "mcq",
+        "subtopic": "",
+        "difficulty": "medium",
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": false,
+            "ok": null,
+            "expected": null,
+            "got": null,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": true,
+            "solver_index": 1,
+            "confidence": 0.95,
+            "reasoning": "The module (m) of a gear is a fundamental parameter that defines the size of the gear teeth. It is defined as the ratio of the pitch circle diameter (d) to the number of teeth (z), i.e., m = d/z. The circular pitch (p) is the distance along the pitch circle between corresponding points on adjacent teeth, given by p = π * d / z. By substituting d/z with m, we get p = π * m, which implies m = p / π. Therefore, the module is the number obtained by dividing the circular pitch (deliteta) by Pi (π), o",
+            "msg": ""
+          },
+          "judge": null
+        }
+      },
+      {
+        "question": "Какво е условието за правилно зацепване на две зъбни колела с правоъгълни зъби?",
+        "options": [
+          "Двете зъбни колела трябва да имат еднакъв брой зъби",
+          "Двете зъбни колела трябва да имат еднакъв модул и един и същ ъгъл на наклон на зъбите",
+          "Двете зъбни колела трябва да имат еднакъв диаметър на делителната окръжност",
+          "Двете зъбни колела трябва да имат еднаква височина на зъбите"
+        ],
+        "correct_index": 1,
+        "id": 4,
+        "type": "mcq",
+        "subtopic": "",
+        "difficulty": "medium",
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": false,
+            "ok": null,
+            "expected": null,
+            "got": null,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": true,
+            "solver_index": 1,
+            "confidence": 1.0,
+            "reasoning": "For two spur gears (right-angled teeth) to mesh correctly, their tooth profiles must be compatible. This requires that the module (m) and the pressure angle (often referred to in the context of tooth inclination or profile angle) are identical for both gears. If the modules differ, the teeth will not fit into the spaces of the other gear. If the pressure angles differ, the contact will be improper, leading to noise, wear, or jamming. The number of teeth and the pitch diameter can differ (which i",
+            "msg": ""
+          },
+          "judge": null
+        }
+      },
+      {
+        "question": "Какво се получава при използване на редуктор (предавателно отношение i > 1)?",
+        "options": [
+          "Увеличаване на скоростта на въртене и намаляване на въртящия момент",
+          "Намаляване на скоростта на въртене и увеличаване на въртящия момент",
+          "Намаляване на скоростта на въртене и намаляване на въртящия момент",
+          "Увеличаване на скоростта на въртене и увеличаване на въртящия момент"
+        ],
+        "correct_index": 1,
+        "id": 5,
+        "type": "mcq",
+        "subtopic": "",
+        "difficulty": "medium",
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": false,
+            "ok": null,
+            "expected": null,
+            "got": null,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": true,
+            "solver_index": 1,
+            "confidence": 1.0,
+            "reasoning": "A reducer (gearbox) with a transmission ratio $i > 1$ is defined as $i = \\frac{n_{in}}{n_{out}} = \\frac{T_{out}}{T_{in}}$. If $i > 1$, then $n_{in} > n_{out}$, meaning the output rotational speed decreases. Consequently, $T_{out} > T_{in}$, meaning the output torque increases. This trade-off conserves power (ignoring losses). Therefore, the result is a decrease in rotational speed and an increase in torque.",
+            "msg": ""
+          },
+          "judge": null
+        }
+      }
+    ]
+  },
+  "pipeline": {
+    "title": "Тест: Зъбни предавки и предавателно отношение",
+    "topic": "Зъбни предавки и предавателно отношение",
+    "questions": [
+      {
+        "id": 1,
+        "type": "mcq",
+        "subtopic": "Основополагащи дефиниции",
+        "difficulty": "easy",
+        "question": "Как се дефинира предавателното отношение (i) на проста зъбна предавка?",
+        "options": [
+          "Разликата между броя на зъбите на воденото и водещото колело",
+          "Отношението на броя на зъбите на воденото колело към броя на зъбите на водещото колело",
+          "Сумата от броя на зъбите на двете колела",
+          "Отношението на броя на зъбите на водещото колело към броя на зъбите на воденото колело"
+        ],
+        "correct_index": 1,
+        "explanation": "Предавателното отношение се дефинира като отношението на броя на зъбите на воденото (изходното) колело към броя на зъбите на водещото (входното) колело. То показва колко пъти се променя ъгловата скорост или въртящия момент.",
+        "calc_expr": null,
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": false,
+            "ok": null,
+            "expected": null,
+            "got": null,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": true,
+            "solver_index": 1,
+            "confidence": 1.0,
+            "reasoning": "The transmission ratio (i) of a simple gear train is defined as the ratio of the angular velocity of the driving gear to the angular velocity of the driven gear (i = ω_driving / ω_driven). Since the angular velocity is inversely proportional to the number of teeth (ω ∝ 1/z), the transmission ratio is equal to the ratio of the number of teeth of the driven gear to the number of teeth of the driving gear (i = z_driven / z_driving). In Bulgarian, 'водещото колело' is the driving gear and 'воденото ",
+            "msg": ""
+          },
+          "judge": null
+        },
+        "first_pass_status": "verified"
+      },
+      {
+        "id": 2,
+        "type": "mcq",
+        "subtopic": "Геометрични параметри",
+        "difficulty": "medium",
+        "question": "При стандартна зъбна предавка с модул m = 2 mm, брой зъби на водещото колело z1 = 20 и брой зъби на воденото колело z2 = 60, каква е разстоянието между осите (a)?",
+        "options": [
+          "160 mm",
+          "120 mm",
+          "40 mm",
+          "80 mm"
+        ],
+        "correct_index": 1,
+        "explanation": "Разстоянието между осите се изчислява по формулата a = m * (z1 + z2) / 2. Замествайки стойностите: a = 2 * (20 + 60) / 2 = 2 * 80 / 2 = 80 mm. Извинение, пресмятането е: a = 2 * 80 / 2 = 80 mm. Очакваният отговор е 80 mm. Да проверим опциите. 120 mm е грешно. 80 mm е в опциите (индекс 1). Да пресметна отново. a = 2 * (20+60)/2 = 80. Верният отговор е 80 mm. Индексът е 1.",
+        "calc_expr": "2 * (20 + 60) / 2",
+        "verification": {
+          "status": "disputed",
+          "reasons": [
+            "числова проверка: изчислено 80, а ключът съдържа 120"
+          ],
+          "structure": [],
+          "numeric": {
+            "applicable": true,
+            "ok": false,
+            "expected": 80.0,
+            "got": 120.0,
+            "msg": "изчислено 80, а ключът съдържа 120"
+          },
+          "blind": {
+            "applicable": true,
+            "ok": null,
+            "solver_index": null,
+            "confidence": null,
+            "reasoning": "",
+            "msg": "решаването не успя: Неуспешна заявка след повторения (429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m9zstwqceqgv1ey7mqg5pryb` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested ). Проверете квотата/мрежата."
+          },
+          "judge": null
+        },
+        "first_pass_status": "disputed"
+      },
+      {
+        "id": 3,
+        "type": "mcq",
+        "subtopic": "Кинематика на предавките",
+        "difficulty": "medium",
+        "question": "Водещо зъбно колело се върти със скорост n1 = 1500 rpm. Предавателното отношение на предавката е i = 3. Каква е ъгловата скорост на воденото колело (n2)?",
+        "options": [
+          "1500 rpm",
+          "300 rpm",
+          "500 rpm",
+          "4500 rpm"
+        ],
+        "correct_index": 2,
+        "explanation": "Връзката между скоростите е n2 = n1 / i. Тъй като предавателното отношение i = 3, скоростта на воденото колело е n2 = 1500 / 3 = 500 rpm. Това означава, че воденото колело се върти по-бавно от водещото.",
+        "calc_expr": "1500 / 3",
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": true,
+            "ok": true,
+            "expected": 500.0,
+            "got": 500.0,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": true,
+            "solver_index": 2,
+            "confidence": 1.0,
+            "reasoning": "The gear ratio $i$ is defined as the ratio of the input speed to the output speed ($i = n_1 / n_2$). Given $n_1 = 1500$ rpm and $i = 3$, we can solve for $n_2$: $n_2 = n_1 / i = 1500 / 3 = 500$ rpm. This corresponds to the second option.",
+            "msg": ""
+          },
+          "judge": null
+        },
+        "first_pass_status": "verified"
+      },
+      {
+        "id": 4,
+        "type": "mcq",
+        "subtopic": "Модул и геометрия",
+        "difficulty": "hard",
+        "question": "Какво представлява модулът (m) на зъбна предавка и каква е неговата връзка с диаметъра на делителната окръжност (d) и броя на зъбите (z)?",
+        "options": [
+          "m = z / d",
+          "m = d * z",
+          "m = d / z",
+          "m = 2 * d / z"
+        ],
+        "correct_index": 2,
+        "explanation": "Модулът е основен геометричен параметър, дефиниран като отношението на диаметъра на делителната окръжност към броя на зъбите (m = d / z). Той определя размера на зъбите и е критичен за съвместимостта на две зъбни колела в контакт.",
+        "calc_expr": null,
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": false,
+            "ok": null,
+            "expected": null,
+            "got": null,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": true,
+            "solver_index": 2,
+            "confidence": 1.0,
+            "reasoning": "The module (m) of a gear is defined as the ratio of the pitch circle diameter (d) to the number of teeth (z). This standard definition in mechanical engineering is expressed by the formula m = d / z. This relationship ensures that gears with the same module can mesh correctly, as the tooth size is proportional to the module.",
+            "msg": ""
+          },
+          "judge": null
+        },
+        "first_pass_status": "verified"
+      },
+      {
+        "id": 5,
+        "type": "mcq",
+        "subtopic": "Видове предавки",
+        "difficulty": "medium",
+        "question": "При конична (конусна) зъбна предавка осите на двете колела:",
+        "options": [
+          "Съседни са, но не се пресичат",
+          "Пресичат се в една точка",
+          "Паралелни са една на друга",
+          "Съвпадат една с друга"
+        ],
+        "correct_index": 1,
+        "explanation": "Коничните предавки се използват за предаване на въртящ момент между осове, които се пресичат в една точка (обикновено под ъгъл от 90 градуса). При цилиндричните предавки осите са паралелни, а при хипоидните – съседни, но не пресичащи се.",
+        "calc_expr": null,
+        "verification": {
+          "status": "unchecked",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": false,
+            "ok": null,
+            "expected": null,
+            "got": null,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": null,
+            "solver_index": null,
+            "confidence": null,
+            "reasoning": "",
+            "msg": "решаването не успя: Неуспешна заявка след повторения (429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m9zstwqceqgv1ey7mqg5pryb` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested). Проверете квотата/мрежата."
+          },
+          "judge": null
+        },
+        "first_pass_status": "unchecked"
+      }
+    ],
+    "summary": {
+      "verified": 3,
+      "disputed": 1,
+      "invalid": 0,
+      "unchecked": 1
+    },
+    "seconds": 438.83,
+    "llm_calls": 4,
+    "model": "groq:qwen/qwen3.8-27b"
+  }
+}

@@ -1,0 +1,393 @@
+{
+  "baseline": {
+    "title": "Baseline: Нормално напрежение и деформация при опън",
+    "topic": "Нормално напрежение и деформация при опън",
+    "questions": [
+      {
+        "question": "Как се определя нормалното напрежение (σ) в пресечното сечение на прът, натоварен с осова опънна сила (N)?",
+        "options": [
+          "σ = N / A",
+          "σ = A / N",
+          "σ = N * A",
+          "σ = N * L"
+        ],
+        "correct_index": 0,
+        "id": 1,
+        "type": "mcq",
+        "subtopic": "",
+        "difficulty": "medium",
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": false,
+            "ok": null,
+            "expected": null,
+            "got": null,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": true,
+            "solver_index": 0,
+            "confidence": 1.0,
+            "reasoning": "Normal stress (σ) is defined as the internal force (N) acting perpendicular to a cross-section divided by the area (A) of that cross-section. Therefore, the formula is σ = N / A.",
+            "msg": ""
+          },
+          "judge": null
+        }
+      },
+      {
+        "question": "Каква е връзката между нормалната деформация (ε) и удължението (ΔL) на прът с начална дължина (L)?",
+        "options": [
+          "ε = L / ΔL",
+          "ε = ΔL * L",
+          "ε = ΔL / L",
+          "ε = L + ΔL"
+        ],
+        "correct_index": 2,
+        "id": 2,
+        "type": "mcq",
+        "subtopic": "",
+        "difficulty": "medium",
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": false,
+            "ok": null,
+            "expected": null,
+            "got": null,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": true,
+            "solver_index": 2,
+            "confidence": 1.0,
+            "reasoning": "Normal strain (ε) is defined as the ratio of the change in length (elongation, ΔL) to the original length (L). Therefore, the formula is ε = ΔL / L.",
+            "msg": ""
+          },
+          "judge": null
+        }
+      },
+      {
+        "question": "Какво представлява модулът на еластичност (E) в контекста на закона на Хук за опън?",
+        "options": [
+          "Съотношението между нормалното напрежение и нормалната деформация в еластичната област",
+          "Максималното напрежение, което материалът може да поеме преди разрушаване",
+          "Ъгълът на срязване при приложено натоварване",
+          "Съотношението между теглото и обема на материала"
+        ],
+        "correct_index": 0,
+        "id": 3,
+        "type": "mcq",
+        "subtopic": "",
+        "difficulty": "medium",
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": false,
+            "ok": null,
+            "expected": null,
+            "got": null,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": true,
+            "solver_index": 0,
+            "confidence": 1.0,
+            "reasoning": "The modulus of elasticity (Young's modulus, E) is defined by Hooke's Law for linear elastic materials. It represents the ratio of normal stress ($\\sigma$) to normal strain ($\\varepsilon$) within the elastic limit, expressed as $E = \\sigma / \\varepsilon$. Option A describes density (specific weight), Option B relates to shear deformation, and Option D describes ultimate tensile strength. Therefore, Option C is the correct definition.",
+            "msg": ""
+          },
+          "judge": null
+        }
+      },
+      {
+        "question": "Какво се случва с напречното сечение на пръта при опън в еластичната област?",
+        "options": [
+          "Остава непроменено",
+          "Увеличава се",
+          "Намалява",
+          "Променя формата си, но запазва площта"
+        ],
+        "correct_index": 2,
+        "id": 4,
+        "type": "mcq",
+        "subtopic": "",
+        "difficulty": "medium",
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": false,
+            "ok": null,
+            "expected": null,
+            "got": null,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": true,
+            "solver_index": 2,
+            "confidence": 1.0,
+            "reasoning": "When a material is subjected to tensile stress within its elastic limit, it elongates in the direction of the force. Due to the Poisson effect, the material contracts laterally (perpendicular to the force). Since the cross-section is perpendicular to the axis of tension, its dimensions decrease, leading to a reduction in the cross-sectional area. This phenomenon is known as lateral contraction.",
+            "msg": ""
+          },
+          "judge": null
+        }
+      },
+      {
+        "question": "Каква е формулата за изчисляване на удължението (ΔL) на прът при опън, ако са известни силата (N), дължината (L), модулът на еластичност (E) и площта на сечението (A)?",
+        "options": [
+          "ΔL = (N * L) / (E * A)",
+          "ΔL = (E * A) / (N * L)",
+          "ΔL = (N * E) / (L * A)",
+          "ΔL = (L * A) / (N * E)"
+        ],
+        "correct_index": 0,
+        "id": 5,
+        "type": "mcq",
+        "subtopic": "",
+        "difficulty": "medium",
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": false,
+            "ok": null,
+            "expected": null,
+            "got": null,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": true,
+            "solver_index": 0,
+            "confidence": 1.0,
+            "reasoning": "The formula for the elongation (ΔL) of a bar under tension is derived from Hooke's Law. Stress (σ) is defined as Force (N) divided by Area (A), so σ = N/A. Strain (ε) is defined as the change in length (ΔL) divided by the original length (L), so ε = ΔL/L. Hooke's Law states that Stress is equal to the Modulus of Elasticity (E) times Strain: σ = E * ε. Substituting the definitions: N/A = E * (ΔL/L). Solving for ΔL: ΔL = (N * L) / (E * A). This matches the third option.",
+            "msg": ""
+          },
+          "judge": null
+        }
+      }
+    ]
+  },
+  "pipeline": {
+    "title": "Нормално напрежение и деформация при опън",
+    "topic": "Нормално напрежение и деформация при опън",
+    "questions": [
+      {
+        "id": 1,
+        "type": "mcq",
+        "subtopic": "Дефиниция на нормално напрежение",
+        "difficulty": "easy",
+        "question": "Как се изчислява средното нормално напрежение в пресечното сечение на пръчка, натоварена с осова сила F?",
+        "options": [
+          "F разделено на обема на пръчката",
+          "F разделено на площта на пресечното сечение",
+          "F умножено по площта на пресечното сечение",
+          "F умножено по дължината на пръчката"
+        ],
+        "correct_index": 1,
+        "explanation": "Средното нормално напрежение се дефинира като отношението на осовата сила към площта на пресечното сечение, перпендикулярно на силата. Формулата е σ = F/A.",
+        "calc_expr": null,
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": false,
+            "ok": null,
+            "expected": null,
+            "got": null,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": true,
+            "solver_index": 1,
+            "confidence": 1.0,
+            "reasoning": "The average normal stress ($\\sigma$) in a cross-section of a rod subjected to an axial force ($F$) is defined as the force distributed over the area of that cross-section. The formula is $\\sigma = F/A$, where $A$ is the cross-sectional area. Therefore, the stress is calculated by dividing the force by the cross-sectional area.",
+            "msg": ""
+          },
+          "judge": null
+        },
+        "first_pass_status": "verified"
+      },
+      {
+        "id": 2,
+        "type": "mcq",
+        "subtopic": "Закон на Хук",
+        "difficulty": "medium",
+        "question": "Каква е връзката между нормалното напрежение σ и нормалната деформация ε в еластичната област?",
+        "options": [
+          "Няма постоянна връзка между σ и ε",
+          "σ е квадратично пропорционално на ε",
+          "σ е обратно пропорционално на ε",
+          "σ е линейно пропорционално на ε"
+        ],
+        "correct_index": 3,
+        "explanation": "Според закона на Хук, в еластичната област нормалното напрежение е линейно пропорционално на нормалната деформация. Връзката се изразява като σ = E * ε, където E е модулът на еластичност.",
+        "calc_expr": null,
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": false,
+            "ok": null,
+            "expected": null,
+            "got": null,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": true,
+            "solver_index": 3,
+            "confidence": 1.0,
+            "reasoning": "In the elastic region of a material's stress-strain curve, Hooke's Law applies. Hooke's Law states that stress ($\\sigma$) is directly proportional to strain ($\\varepsilon$), expressed as $\\sigma = E \\varepsilon$, where $E$ is the Young's modulus (a constant for a given material within the elastic limit). Therefore, the relationship is linear.",
+            "msg": ""
+          },
+          "judge": null
+        },
+        "first_pass_status": "verified"
+      },
+      {
+        "id": 3,
+        "type": "mcq",
+        "subtopic": "Изчисление на деформация",
+        "difficulty": "medium",
+        "question": "Стеелна пръчка с дължина L = 1.5 m е подложена на опън. Ако нормалното напрежение в пръчката е σ = 120 MPa, а модулът на еластичност на стоманата е E = 200 GPa, каква е относителната деформация (ε) на пръчката?",
+        "options": [
+          "0.0004",
+          "0.0012",
+          "0.0008",
+          "0.0006"
+        ],
+        "correct_index": 3,
+        "explanation": "Относителната деформация (ε) се изчислява чрез закона на Хук: ε = σ / E. Първо трябва да се унифицират мерните единици. Дадено е: σ = 120 MPa = 120 × 10⁶ Pa и E = 200 GPa = 200 × 10⁹ Pa. Замествайки във формулата: ε = (120 × 10⁶) / (200 × 10⁹) = 120 / 200 000 = 0.0006. Дължината на пръчката не е необходима за изчисляване на относителната деформация, тъй като тя зависи само от напрежението и модула на еластичност.",
+        "calc_expr": "120e6 / 200e9",
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": true,
+            "ok": true,
+            "expected": 0.0006,
+            "got": 0.0006,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": true,
+            "solver_index": 3,
+            "confidence": 1.0,
+            "reasoning": "The problem asks for the relative deformation (strain, ε) of a steel rod under tension. According to Hooke's Law for linear elastic materials, the relationship between normal stress (σ) and normal strain (ε) is given by the formula σ = E * ε, where E is the modulus of elasticity (Young's modulus). Therefore, the strain can be calculated as ε = σ / E. Given values: σ = 120 MPa and E = 200 GPa. First, convert the units to be consistent. 120 MPa = 120 × 10^6 Pa. 200 GPa = 200 × 10^9 Pa. Now, calcul",
+            "msg": ""
+          },
+          "judge": null
+        },
+        "first_pass_status": "disputed",
+        "repair_attempts": 1
+      },
+      {
+        "id": 4,
+        "type": "mcq",
+        "subtopic": "Модул на еластичност",
+        "difficulty": "hard",
+        "question": "При опън на изотропен материал с модул на еластичност $E = 200 \\text{ GPa}$ и коефициент на Поасон $\\nu = 0.3$, ако нормалното напрежение по оста на натоварване е $\\sigma_x = 100 \\text{ MPa}$, каква е стойността на нормалната деформация $\\varepsilon_y$ в напречната посока?",
+        "options": [
+          "-5.0 \\times 10^{-4}",
+          "1.5 \\times 10^{-4}",
+          "-1.5 \\times 10^{-4}",
+          "5.0 \\times 10^{-4}"
+        ],
+        "correct_index": 2,
+        "explanation": "Според закона на Хук за изотропен материал при едноосно натоварване, напречната деформация $\\varepsilon_y$ се изчислява по формулата $\\varepsilon_y = -\\nu \\frac{\\sigma_x}{E}$. Замествайки стойностите: $\\varepsilon_y = -0.3 \\times \\frac{100 \\times 10^6 \\text{ Pa}}{200 \\times 10^9 \\text{ Pa}} = -0.3 \\times 0.0005 = -0.00015 = -1.5 \\times 10^{-4}$. Знакът минус показва, че деформацията е съкращение (намаляване на напречното сечение).",
+        "calc_expr": "-0.3 * (100e6 / 200e9)",
+        "verification": {
+          "status": "disputed",
+          "reasons": [
+            "числова проверка: изчислено -0.00015, а ключът съдържа -1.5"
+          ],
+          "structure": [],
+          "numeric": {
+            "applicable": true,
+            "ok": false,
+            "expected": -0.00015,
+            "got": -1.5,
+            "msg": "изчислено -0.00015, а ключът съдържа -1.5"
+          },
+          "blind": {
+            "applicable": true,
+            "ok": true,
+            "solver_index": 2,
+            "confidence": 1.0,
+            "reasoning": "The problem asks for the transverse normal strain $\\varepsilon_y$ in an isotropic material under uniaxial tension along the x-axis. Given: Young's modulus $E = 200 \\text{ GPa} = 200,000 \\text{ MPa}$, Poisson's ratio $\\nu = 0.3$, and normal stress $\\sigma_x = 100 \\text{ MPa}$. Since the loading is uniaxial, $\\sigma_y = 0$ and $\\sigma_z = 0$. According to Hooke's Law for isotropic materials, the transverse strain is given by $\\varepsilon_y = -\\nu \\frac{\\sigma_x}{E}$. Substituting the values: $\\var",
+            "msg": ""
+          },
+          "judge": null
+        },
+        "first_pass_status": "disputed",
+        "repair_attempts": 1
+      },
+      {
+        "id": 5,
+        "type": "mcq",
+        "subtopic": "Единици за напрежение",
+        "difficulty": "easy",
+        "question": "Коя от следните единици е еквивалентна на 1 Паскал (Pa) при измерване на нормално напрежение?",
+        "options": [
+          "1 N·m",
+          "1 kg/m²",
+          "1 N/m²",
+          "1 N/m"
+        ],
+        "correct_index": 2,
+        "explanation": "Паскалът (Pa) е SI единицата за напрежение и дефинирана е като сила от 1 Нютон, разпределена равномерно върху площ от 1 квадратен метър. Следователно 1 Pa = 1 N/m². Останалите опции представляват единици за работа/енергия (N·m), линейна плътност на силата (N/m) или масова плътност (kg/m²).",
+        "calc_expr": null,
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": false,
+            "ok": null,
+            "expected": null,
+            "got": null,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": true,
+            "solver_index": 2,
+            "confidence": 1.0,
+            "reasoning": "Pressure or normal stress is defined as force per unit area. The SI unit for force is the Newton (N) and the SI unit for area is the square meter (m²). Therefore, 1 Pascal (Pa) is defined as 1 Newton per square meter (N/m²). Option A (kg/m²) is a unit of surface density. Option B (N/m) is a unit of surface tension or spring constant. Option D (N·m) is a unit of torque or energy (Joule).",
+            "msg": ""
+          },
+          "judge": null
+        },
+        "first_pass_status": "unchecked",
+        "repair_attempts": 1
+      }
+    ],
+    "summary": {
+      "verified": 4,
+      "disputed": 1,
+      "invalid": 0,
+      "unchecked": 0
+    },
+    "seconds": 415.8,
+    "llm_calls": 11,
+    "model": "groq:qwen/qwen3.8-27b"
+  }
+}

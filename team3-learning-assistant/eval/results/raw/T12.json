@@ -1,0 +1,214 @@
+{
+  "baseline": {
+    "questions": []
+  },
+  "pipeline": {
+    "title": "Опорни реакции и огъващ момент на проста греда",
+    "topic": "Опорни реакции и огъващ момент на проста греда",
+    "questions": [
+      {
+        "id": 1,
+        "type": "mcq",
+        "subtopic": "Опорни реакции при равномерно разпределено натоварване",
+        "difficulty": "easy",
+        "question": "Проста греда с дължина L = 4 m е натоварена с равномерно разпределено натоварване q = 10 kN/m. Каква е стойността на опорната реакция в лявата опора?",
+        "options": [
+          "10 kN",
+          "40 kN",
+          "80 kN",
+          "20 kN"
+        ],
+        "correct_index": 1,
+        "explanation": "Сумарната сила от равномерно разпределеното натоварване е P = q * L = 10 * 4 = 40 kN. При симетрично натоварване на проста греда, всяка опора поема половината от общата тежест, следователно R_A = 40 / 2 = 20 kN. Очакваната стойност е 20 kN.",
+        "calc_expr": "10 * 4 / 2",
+        "verification": {
+          "status": "disputed",
+          "reasons": [
+            "числова проверка: изчислено 20, а ключът съдържа 40"
+          ],
+          "structure": [],
+          "numeric": {
+            "applicable": true,
+            "ok": false,
+            "expected": 20.0,
+            "got": 40.0,
+            "msg": "изчислено 20, а ключът съдържа 40"
+          },
+          "blind": {
+            "applicable": true,
+            "ok": null,
+            "solver_index": null,
+            "confidence": null,
+            "reasoning": "",
+            "msg": "решаването не успя: Неуспешна заявка след повторения (429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m9zstwqceqgv1ey7mqg5pryb` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested). Проверете квотата/мрежата."
+          },
+          "judge": null
+        },
+        "first_pass_status": "disputed"
+      },
+      {
+        "id": 2,
+        "type": "mcq",
+        "subtopic": "Опорни реакции при съсредоточена сила",
+        "difficulty": "medium",
+        "question": "Проста греда с дължина L = 6 m е натоварена със съсредоточена сила P = 30 kN, приложена на разстояние a = 2 m от лявата опора. Каква е стойността на опорната реакция в дясната опора?",
+        "options": [
+          "15 kN",
+          "30 kN",
+          "10 kN",
+          "20 kN"
+        ],
+        "correct_index": 2,
+        "explanation": "За да се намери реакцията в дясната опора (R_B), се взема момент около лявата опора (A). Уравнението е: R_B * L - P * a = 0. Следователно R_B = (P * a) / L = (30 * 2) / 6 = 10 kN.",
+        "calc_expr": "(30 * 2) / 6",
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": true,
+            "ok": true,
+            "expected": 10.0,
+            "got": 10.0,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": null,
+            "solver_index": null,
+            "confidence": null,
+            "reasoning": "",
+            "msg": "решаването не успя: Неуспешна заявка след повторения (429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m9zstwqceqgv1ey7mqg5pryb` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested). Проверете квотата/мрежата."
+          },
+          "judge": null
+        },
+        "first_pass_status": "verified"
+      },
+      {
+        "id": 3,
+        "type": "mcq",
+        "subtopic": "Максимален огъващ момент при равномерно разпределено натоварване",
+        "difficulty": "medium",
+        "question": "Проста греда с дължина L = 4 m е натоварена с равномерно разпределено натоварване q = 20 kN/m. Каква е стойността на максималния огъващ момент в средата на гредата?",
+        "options": [
+          "80 kN·m",
+          "160 kN·m",
+          "60 kN·m",
+          "40 kN·m"
+        ],
+        "correct_index": 0,
+        "explanation": "Максималният огъващ момент за проста греда с равномерно разпределено натоварване се намира в средата и се изчислява по формулата M_max = (q * L^2) / 8. Замествайки стойностите: M_max = (20 * 4^2) / 8 = (20 * 16) / 8 = 320 / 8 = 40 kN·m. Очакваният отговор е 40 kN·m.",
+        "calc_expr": "(20 * 4**2) / 8",
+        "verification": {
+          "status": "disputed",
+          "reasons": [
+            "числова проверка: изчислено 40, а ключът съдържа 80"
+          ],
+          "structure": [],
+          "numeric": {
+            "applicable": true,
+            "ok": false,
+            "expected": 40.0,
+            "got": 80.0,
+            "msg": "изчислено 40, а ключът съдържа 80"
+          },
+          "blind": {
+            "applicable": true,
+            "ok": null,
+            "solver_index": null,
+            "confidence": null,
+            "reasoning": "",
+            "msg": "решаването не успя: Неуспешна заявка след повторения (429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m9zstwqceqgv1ey7mqg5pryb` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested). Проверете квотата/мрежата."
+          },
+          "judge": null
+        },
+        "first_pass_status": "disputed"
+      },
+      {
+        "id": 4,
+        "type": "mcq",
+        "subtopic": "Огъващ момент при съсредоточена сила",
+        "difficulty": "hard",
+        "question": "Проста греда с дължина L = 10 m е натоварена със съсредоточена сила P = 50 kN, приложена на разстояние a = 3 m от лявата опора. Каква е стойността на огъващия момент в точката на приложение на силата?",
+        "options": [
+          "150 kN·m",
+          "210 kN·m",
+          "105 kN·m",
+          "350 kN·m"
+        ],
+        "correct_index": 2,
+        "explanation": "Огъващият момент в точката на приложение на силата (x = a) се изчислява като произведение на реакцията в лявата опора и разстоянието до точката. Първо намираме R_A: R_A = P * (L - a) / L = 50 * (10 - 3) / 10 = 35 kN. След това M = R_A * a = 35 * 3 = 105 kN·m.",
+        "calc_expr": "(50 * (10 - 3) / 10) * 3",
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": true,
+            "ok": true,
+            "expected": 105.0,
+            "got": 105.0,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": null,
+            "solver_index": null,
+            "confidence": null,
+            "reasoning": "",
+            "msg": "решаването не успя: Неуспешна заявка след повторения (429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m9zstwqceqgv1ey7mqg5pryb` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested). Проверете квотата/мрежата."
+          },
+          "judge": null
+        },
+        "first_pass_status": "verified"
+      },
+      {
+        "id": 5,
+        "type": "mcq",
+        "subtopic": "Комбинирано натоварване",
+        "difficulty": "hard",
+        "question": "Проста греда с дължина L = 5 m е натоварена с равномерно разпределено натоварване q = 10 kN/m и съсредоточена сила P = 25 kN в средата. Каква е стойността на опорната реакция в лявата опора?",
+        "options": [
+          "37.5 kN",
+          "50 kN",
+          "62.5 kN",
+          "25 kN"
+        ],
+        "correct_index": 0,
+        "explanation": "Общата сила от разпределеното натоварване е Q = q * L = 10 * 5 = 50 kN. Тъй като натоварването (и разпределеното, и съсредоточеното в средата) е симетрично спрямо средата на гредата, всяка опора поема половината от общата натоварваща сила. Обща сила = Q + P = 50 + 25 = 75 kN. Реакцията в лявата опора R_A = 75 / 2 = 37.5 kN.",
+        "calc_expr": "(10 * 5 + 25) / 2",
+        "verification": {
+          "status": "verified",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": true,
+            "ok": true,
+            "expected": 37.5,
+            "got": 37.5,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": null,
+            "solver_index": null,
+            "confidence": null,
+            "reasoning": "",
+            "msg": "решаването не успя: Неуспешна заявка след повторения (429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m9zstwqceqgv1ey7mqg5pryb` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested). Проверете квотата/мрежата."
+          },
+          "judge": null
+        },
+        "first_pass_status": "verified"
+      }
+    ],
+    "summary": {
+      "verified": 3,
+      "disputed": 2,
+      "invalid": 0,
+      "unchecked": 0
+    },
+    "seconds": 681.48,
+    "llm_calls": 1,
+    "model": "groq:qwen/qwen3.8-27b"
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "baseline": {
+    "title": "Baseline: Закон на Хук и еластични деформации",
+    "topic": "Закон на Хук и еластични деформации",
+    "questions": [
+      {
+        "question": "Какво гласи Законът на Хук за линейно еластичните деформации?",
+        "options": [
+          "Напрежението е обратно пропорционално на деформацията.",
+          "Напрежението е пряко пропорционално на деформацията в рамките на еластичността.",
+          "Деформацията е независима от приложеното натоварване.",
+          "Модулът на еластичност е константа, равна на нула."
+        ],
+        "correct_index": 1,
+        "id": 1,
+        "type": "mcq",
+        "subtopic": "",
+        "difficulty": "medium",
+        "verification": {
+          "status": "unchecked",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": false,
+            "ok": null,
+            "expected": null,
+            "got": null,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": null,
+            "solver_index": null,
+            "confidence": null,
+            "reasoning": "",
+            "msg": "решаването не успя: Неуспешна заявка след повторения (429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m9zstwqceqgv1ey7mqg5pryb` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested). Проверете квотата/мрежата."
+          },
+          "judge": null
+        }
+      },
+      {
+        "question": "Каква е формулата за нормално напрежение (σ) при опън или натиск?",
+        "options": [
+          "σ = F * A",
+          "σ = F / A",
+          "σ = A / F",
+          "σ = F + A"
+        ],
+        "correct_index": 1,
+        "id": 2,
+        "type": "mcq",
+        "subtopic": "",
+        "difficulty": "medium",
+        "verification": {
+          "status": "unchecked",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": false,
+            "ok": null,
+            "expected": null,
+            "got": null,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": null,
+            "solver_index": null,
+            "confidence": null,
+            "reasoning": "",
+            "msg": "решаването не успя: Неуспешна заявка след повторения (429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m9zstwqceqgv1ey7mqg5pryb` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested). Проверете квотата/мрежата."
+          },
+          "judge": null
+        }
+      },
+      {
+        "question": "Как се дефинира относителната деформация (ε) на прът при опън?",
+        "options": [
+          "Промяната в дължината, делена на първоначалната дължина (ΔL / L₀).",
+          "Приложената сила, делена на площта на напречното сечение (F / A).",
+          "Площта на напречното сечение, делена на дължината (A / L₀).",
+          "Силата, умножена с промяната в дължината (F * ΔL)."
+        ],
+        "correct_index": 0,
+        "id": 3,
+        "type": "mcq",
+        "subtopic": "",
+        "difficulty": "medium",
+        "verification": {
+          "status": "unchecked",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": false,
+            "ok": null,
+            "expected": null,
+            "got": null,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": null,
+            "solver_index": null,
+            "confidence": null,
+            "reasoning": "",
+            "msg": "решаването не успя: Неуспешна заявка след повторения (429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m9zstwqceqgv1ey7mqg5pryb` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested). Проверете квотата/мрежата."
+          },
+          "judge": null
+        }
+      },
+      {
+        "question": "Каква е връзката между модула на еластичност (E), напрежението (σ) и деформацията (ε) според Закона на Хук?",
+        "options": [
+          "E = σ / ε",
+          "E = σ * ε",
+          "E = ε / σ",
+          "E = σ + ε"
+        ],
+        "correct_index": 0,
+        "id": 4,
+        "type": "mcq",
+        "subtopic": "",
+        "difficulty": "medium",
+        "verification": {
+          "status": "unchecked",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": false,
+            "ok": null,
+            "expected": null,
+            "got": null,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": null,
+            "solver_index": null,
+            "confidence": null,
+            "reasoning": "",
+            "msg": "решаването не успя: Неуспешна заявка след повторения (429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m9zstwqceqgv1ey7mqg5pryb` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested). Проверете квотата/мрежата."
+          },
+          "judge": null
+        }
+      },
+      {
+        "question": "Какво представлява границата на еластичност на един материал?",
+        "options": [
+          "Максималното напрежение, при което материалът се разрушава.",
+          "Напрежението, при което материалът започва да тече пластично.",
+          "Максималното напрежение, при което материалът се връща в първоначалната си форма след премахване на натоварването.",
+          "Минималното напрежение, необходимо за започване на деформация."
+        ],
+        "correct_index": 2,
+        "id": 5,
+        "type": "mcq",
+        "subtopic": "",
+        "difficulty": "medium",
+        "verification": {
+          "status": "unchecked",
+          "reasons": [],
+          "structure": [],
+          "numeric": {
+            "applicable": false,
+            "ok": null,
+            "expected": null,
+            "got": null,
+            "msg": ""
+          },
+          "blind": {
+            "applicable": true,
+            "ok": null,
+            "solver_index": null,
+            "confidence": null,
+            "reasoning": "",
+            "msg": "решаването не успя: Неуспешна заявка след повторения (429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m9zstwqceqgv1ey7mqg5pryb` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested). Проверете квотата/мрежата."
+          },
+          "judge": null
+        }
+      }
+    ]
+  },
+  "pipeline": {
+    "questions": [],
+    "seconds": 0,
+    "llm_calls": 0
+  }
+}

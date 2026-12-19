@@ -1,0 +1,319 @@
+{
+  "model": "groq:qwen/qwen3.8-27b",
+  "n_per_topic": 5,
+  "aggregate": {
+    "baseline": {
+      "schema_valid_rate": 1.0,
+      "verified_rate": 0.833,
+      "flagged_rate": 0.167,
+      "avg_seconds": 57.913,
+      "avg_llm_calls": 0.5
+    },
+    "pipeline_first_pass": {
+      "schema_valid_rate": 1.0,
+      "verified_rate": 0.714,
+      "flagged_rate": 0.286
+    },
+    "pipeline_final": {
+      "schema_valid_rate": 1.0,
+      "verified_rate": 0.8,
+      "flagged_rate": 0.2,
+      "avg_seconds": 167.782,
+      "avg_llm_calls": 3.75
+    }
+  },
+  "per_topic": [
+    {
+      "id": "T01",
+      "topic": "Закон на Ом и електрически вериги",
+      "baseline_error": null,
+      "pipeline_error": null,
+      "baseline": {
+        "n": 5,
+        "schema_valid_rate": 1.0,
+        "verified_rate": 1.0,
+        "flagged_rate": 0.0,
+        "seconds": 1.86,
+        "llm_calls": 1
+      },
+      "pipeline_first_pass": {
+        "n": 5,
+        "schema_valid_rate": 1.0,
+        "verified_rate": 0.8,
+        "flagged_rate": 0.2
+      },
+      "pipeline_final": {
+        "n": 5,
+        "schema_valid_rate": 1.0,
+        "verified_rate": 0.8,
+        "flagged_rate": 0.2,
+        "seconds": 98.06,
+        "llm_calls": 8
+      }
+    },
+    {
+      "id": "T02",
+      "topic": "Последователно и паралелно свързване на резистори",
+      "baseline_error": null,
+      "pipeline_error": null,
+      "baseline": {
+        "n": 5,
+        "schema_valid_rate": 1.0,
+        "verified_rate": 1.0,
+        "flagged_rate": 0.0,
+        "seconds": 7.39,
+        "llm_calls": 1
+      },
+      "pipeline_first_pass": {
+        "n": 5,
+        "schema_valid_rate": 1.0,
+        "verified_rate": 0.8,
+        "flagged_rate": 0.2
+      },
+      "pipeline_final": {
+        "n": 5,
+        "schema_valid_rate": 1.0,
+        "verified_rate": 0.8,
+        "flagged_rate": 0.2,
+        "seconds": 142.45,
+        "llm_calls": 8
+      }
+    },
+    {
+      "id": "T03",
+      "topic": "Закони на Кирхоф",
+      "baseline_error": "Неуспешна заявка след повторения (429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m9zstwqceqgv1ey7mqg5pryb` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested ). Проверете квотата/мрежата.",
+      "pipeline_error": null,
+      "baseline": {
+        "n": 0,
+        "seconds": 100.16,
+        "llm_calls": 0
+      },
+      "pipeline_first_pass": {
+        "n": 5,
+        "schema_valid_rate": 1.0,
+        "verified_rate": 0.8,
+        "flagged_rate": 0.2
+      },
+      "pipeline_final": {
+        "n": 5,
+        "schema_valid_rate": 1.0,
+        "verified_rate": 1.0,
+        "flagged_rate": 0.0,
+        "seconds": 183.59,
+        "llm_calls": 7
+      }
+    },
+    {
+      "id": "T04",
+      "topic": "Нормално напрежение и деформация при опън",
+      "baseline_error": null,
+      "pipeline_error": null,
+      "baseline": {
+        "n": 5,
+        "schema_valid_rate": 1.0,
+        "verified_rate": 1.0,
+        "flagged_rate": 0.0,
+        "seconds": 28.93,
+        "llm_calls": 1
+      },
+      "pipeline_first_pass": {
+        "n": 5,
+        "schema_valid_rate": 1.0,
+        "verified_rate": 0.4,
+        "flagged_rate": 0.6
+      },
+      "pipeline_final": {
+        "n": 5,
+        "schema_valid_rate": 1.0,
+        "verified_rate": 0.8,
+        "flagged_rate": 0.2,
+        "seconds": 415.8,
+        "llm_calls": 11
+      }
+    },
+    {
+      "id": "T05",
+      "topic": "Основни закони на Нютон и кинетична енергия",
+      "baseline_error": null,
+      "pipeline_error": null,
+      "baseline": {
+        "n": 5,
+        "schema_valid_rate": 1.0,
+        "verified_rate": 1.0,
+        "flagged_rate": 0.0,
+        "seconds": 16.79,
+        "llm_calls": 1
+      },
+      "pipeline_first_pass": {
+        "n": 5,
+        "schema_valid_rate": 1.0,
+        "verified_rate": 1.0,
+        "flagged_rate": 0.0
+      },
+      "pipeline_final": {
+        "n": 5,
+        "schema_valid_rate": 1.0,
+        "verified_rate": 1.0,
+        "flagged_rate": 0.0,
+        "seconds": 53.17,
+        "llm_calls": 6
+      }
+    },
+    {
+      "id": "T06",
+      "topic": "Зъбни предавки и предавателно отношение",
+      "baseline_error": null,
+      "pipeline_error": null,
+      "baseline": {
+        "n": 5,
+        "schema_valid_rate": 1.0,
+        "verified_rate": 1.0,
+        "flagged_rate": 0.0,
+        "seconds": 55.4,
+        "llm_calls": 1
+      },
+      "pipeline_first_pass": {
+        "n": 5,
+        "schema_valid_rate": 1.0,
+        "verified_rate": 0.6,
+        "flagged_rate": 0.4
+      },
+      "pipeline_final": {
+        "n": 5,
+        "schema_valid_rate": 1.0,
+        "verified_rate": 0.6,
+        "flagged_rate": 0.4,
+        "seconds": 438.83,
+        "llm_calls": 4
+      }
+    },
+    {
+      "id": "T07",
+      "topic": "Първи закон на термодинамиката и КПД на двигатели",
+      "baseline_error": "Неуспешна заявка след повторения (429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m9zstwqceqgv1ey7mqg5pryb` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested). Проверете квотата/мрежата.",
+      "pipeline_error": "Неуспешна заявка след повторения (429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m9zstwqceqgv1ey7mqg5pryb` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested). Проверете квотата/мрежата.",
+      "baseline": {
+        "n": 0,
+        "seconds": 96.08,
+        "llm_calls": 0
+      },
+      "pipeline_first_pass": {
+        "n": 0
+      },
+      "pipeline_final": {
+        "n": 0,
+        "seconds": 0,
+        "llm_calls": 0
+      }
+    },
+    {
+      "id": "T08",
+      "topic": "Налягане и закон на Паскал",
+      "baseline_error": "Неуспешна заявка след повторения (429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m9zstwqceqgv1ey7mqg5pryb` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested). Проверете квотата/мрежата.",
+      "pipeline_error": "Неуспешна заявка след повторения (429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m9zstwqceqgv1ey7mqg5pryb` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested). Проверете квотата/мрежата.",
+      "baseline": {
+        "n": 0,
+        "seconds": 96.2,
+        "llm_calls": 0
+      },
+      "pipeline_first_pass": {
+        "n": 0
+      },
+      "pipeline_final": {
+        "n": 0,
+        "seconds": 0,
+        "llm_calls": 0
+      }
+    },
+    {
+      "id": "T09",
+      "topic": "Електрическа мощност и енергия",
+      "baseline_error": "Неуспешна заявка след повторения (429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m9zstwqceqgv1ey7mqg5pryb` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested). Проверете квотата/мрежата.",
+      "pipeline_error": "Неуспешна заявка след повторения (429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m9zstwqceqgv1ey7mqg5pryb` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested). Проверете квотата/мрежата.",
+      "baseline": {
+        "n": 0,
+        "seconds": 96.17,
+        "llm_calls": 0
+      },
+      "pipeline_first_pass": {
+        "n": 0
+      },
+      "pipeline_final": {
+        "n": 0,
+        "seconds": 0,
+        "llm_calls": 0
+      }
+    },
+    {
+      "id": "T10",
+      "topic": "Закон на Хук и еластични деформации",
+      "baseline_error": null,
+      "pipeline_error": "Неуспешна заявка след повторения (429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m9zstwqceqgv1ey7mqg5pryb` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested). Проверете квотата/мрежата.",
+      "baseline": {
+        "n": 5,
+        "schema_valid_rate": 1.0,
+        "verified_rate": 0.0,
+        "flagged_rate": 1.0,
+        "seconds": 3.02,
+        "llm_calls": 1
+      },
+      "pipeline_first_pass": {
+        "n": 0
+      },
+      "pipeline_final": {
+        "n": 0,
+        "seconds": 0,
+        "llm_calls": 0
+      }
+    },
+    {
+      "id": "T11",
+      "topic": "Преобразуване на мерни единици в инженерството",
+      "baseline_error": "Неуспешна заявка след повторения (429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m9zstwqceqgv1ey7mqg5pryb` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested). Проверете квотата/мрежата.",
+      "pipeline_error": "Неуспешна заявка след повторения (429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m9zstwqceqgv1ey7mqg5pryb` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested). Проверете квотата/мрежата.",
+      "baseline": {
+        "n": 0,
+        "seconds": 96.37,
+        "llm_calls": 0
+      },
+      "pipeline_first_pass": {
+        "n": 0
+      },
+      "pipeline_final": {
+        "n": 0,
+        "seconds": 0,
+        "llm_calls": 0
+      }
+    },
+    {
+      "id": "T12",
+      "topic": "Опорни реакции и огъващ момент на проста греда",
+      "baseline_error": "Неуспешна заявка след повторения (429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m9zstwqceqgv1ey7mqg5pryb` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested). Проверете квотата/мрежата.",
+      "pipeline_error": null,
+      "baseline": {
+        "n": 0,
+        "seconds": 96.58,
+        "llm_calls": 0
+      },
+      "pipeline_first_pass": {
+        "n": 5,
+        "schema_valid_rate": 1.0,
+        "verified_rate": 0.6,
+        "flagged_rate": 0.4
+      },
+      "pipeline_final": {
+        "n": 5,
+        "schema_valid_rate": 1.0,
+        "verified_rate": 0.6,
+        "flagged_rate": 0.4,
+        "seconds": 681.48,
+        "llm_calls": 1
+      }
+    }
+  ],
+  "tokens": {
+    "input": 17908,
+    "output": 34155
+  }
+}
